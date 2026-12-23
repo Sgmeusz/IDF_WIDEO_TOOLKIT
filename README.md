@@ -1,2 +1,1 @@
-(./screenshot-20261224-002703.png)
-International Defense Force Wideo Toolkit - by  Sgmeusz https://github.com/Sgmeusz/
+![Bruce Main Menu](./media/pictures/bruce_banner.jpg)
