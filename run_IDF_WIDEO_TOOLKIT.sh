@@ -1,5 +1,4 @@
 #!/bin/bash
-cd /home/hydra3
+python3 -m venv venv
 source venv/bin/activate
-cd /home/hydra3/hack
 python3 IDF_wideo_toolkit.py
