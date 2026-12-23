@@ -1,1 +1,1 @@
-![Bruce Main Menu](./media/pictures/bruce_banner.jpg)
+![Bruce Main Menu](screenshot-20261224-002703.png)
