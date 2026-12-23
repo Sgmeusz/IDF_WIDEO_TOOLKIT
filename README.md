@@ -16,3 +16,8 @@ git clone https://github.com/Sgmeusz/IDF_WIDEO_TOOLKIT
 cd IDF_WIDEO_TOOLKIT
 ./run_IDF_WIDEO_TOOLKIT.sh
 ```
+
+# To run 🏃‍♂️
+```sh
+./run_IDF_WIDEO_TOOLKIT.sh
+```
